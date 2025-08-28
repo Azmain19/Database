@@ -1,0 +1,16 @@
+1) select ename ,sal,sal*(5/100), sal*(5/100)+sal
+from emp
+
+2) select ename,sal,sal*12+comm
+from emp
+where ename ='TURNER'
+
+3) select empno ||' has on '  || deptno as " department "
+from emp
+
+4)select ename || ' hired on ' || hiredate as "joined"
+from emp 
+
+5) select ename,sal
+from emp
+where sal > 800

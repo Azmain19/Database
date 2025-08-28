@@ -1,0 +1,26 @@
+1.select ename ,job , hiredate ,empno from emp
+where job = 'MANAGER'
+
+2.select ename , job , sal from emp
+where sal>comm
+
+3.select ename,job from emp 
+where sal <>1200
+
+4.select empno,job from emp
+where sal between 1200 and 4000
+
+5.select ename from emp
+where ename like '%T%'
+
+6.select ename,job from emp
+where ename not in ('SMITH','TURNER','SCOTT')
+
+7.select ename ,job,hiredate from emp 
+Order by hiredate DESC
+
+8.select ename ,job,sal, sal*(5/100) "5% increment" from emp 
+where job in ('MANAGER','PRESIDENT','ANALYST')
+order by sal*(5/100)
+
+

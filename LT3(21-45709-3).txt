@@ -1,0 +1,45 @@
+1) select deptno, ename , sal from emp
+   where job = 'MANAGER'
+
+2) select ename || deptno "Merged cell" from emp 
+   where length(ename) <=7 
+
+3) select ename , job  from emp 
+   where job = 'ANALYST'
+
+
+4) select round (79.78) ,TRUNC (79.78 )
+   from dual;
+
+5) select sysdate from dual;
+
+6) select comm , sal , ename , MOD(comm, sal ) from emp 
+   where job = 'MANAGER'
+
+7) select ename, (SYSDATE-hiredate) / 30
+   from   emp
+   where  ename = 'TURNER';
+
+8) select  NEXT_DAY ('12-OCT-22','WEDNESDAY') from dual
+
+
+9) select ename, (SYSDATE-hiredate) / 30
+   from  emp
+   where  ename = 'BLAKE';
+
+
+10 ) select TO_CHAR(sal,'$9,999.00') SALARY
+   from	emp
+   where ename = 'TURNER';
+
+11) select ename, comm*12, NVL(comm,0)*12
+  from  emp;
+
+12) select ename , job , sal , job ,
+    DECODE (job ,  'CLERK', sal*0.02,
+                   'PRESIDENT' ,sal* 0.05,
+                   'SELSMAN', sal*0.07,sal    )
+                    from emp
+
+13) select INITCAP('I LOVE MY COUNTRY AND I LOVE MY JOB')
+from dual
